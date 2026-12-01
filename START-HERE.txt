@@ -1,0 +1,11 @@
+TOGETHER LIVE
+
+1) Instalează Node.js 20+
+2) Deschide terminalul în folderul proiectului
+3) Rulează: npm install
+4) Copiază .env.example ca .env
+5) Editează .env și setează JWT_SECRET, ADMIN_EMAIL și ADMIN_PASSWORD
+6) Rulează: npm start
+7) Intră pe http://localhost:3000
+
+Citește README.md pentru funcții și limitări înainte de publicare.
